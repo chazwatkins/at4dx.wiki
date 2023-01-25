@@ -1,9 +1,3 @@
-# Domains
-
-What are domain classes... TBD
-
-## Domain Processes
-
 Domain Processes are an ordered series of classes that filter and mutate SObjects for a defined business process.
 
 ### How are Domain Processes used?
