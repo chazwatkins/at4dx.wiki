@@ -1,0 +1,1 @@
+Force DI Module Pattern

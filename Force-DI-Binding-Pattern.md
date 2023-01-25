@@ -1,0 +1,1 @@
+force-di binding pattern
